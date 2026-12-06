@@ -1,0 +1,18 @@
+services:
+  hub:
+    build:
+      context: .
+      args:
+        SITE_URL: https://arthurp.fr
+    image: arthur-hub:local
+    container_name: arthur-hub
+    restart: unless-stopped
+    environment:
+      BIND_ADDR: 0.0.0.0:8080
+    ports:
+      - "8080:8080"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

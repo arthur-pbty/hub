@@ -1,0 +1,12 @@
+{
+  "site_url": "https://arthurp.fr",
+  "card": {
+    "kicker": "LE HUB  /  PROJETS, SITES, CONTACT",
+    "badge": "PROJETS  +  SITES  +  CONTACT",
+    "d1": "Tous mes projets, mes sites",
+    "d2": "auto-hébergés et comment me joindre",
+    "foot": "HUB  •  PROJETS  •  HOMELAB  •  CONTACT",
+    "code1": "$ ls ~/projets",
+    "code2": "rust / web / linux / ios"
+  }
+}
