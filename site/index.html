@@ -31,6 +31,7 @@
 <header class="topbar">
 <a class="brand" href="#couverture">Arthur <b>Puechberty.</b></a>
 <nav aria-label="Navigation principale"><a href="#sites">Sites</a><a href="#projets">Projets</a><a href="#homelab">Homelab</a><a href="#contact">Contact</a></nav>
+<a class="vers-mes-sites" href="#mes-sites"><span class="vms-tous">Tous </span>mes sites</a>
 </header>
 <main class="page-stack" id="contenu">
 
@@ -58,10 +59,12 @@
 <div class="title-row"><h2 class="heading" id="sites-heading">SITES<br/>EN LIGNE<span style="color:var(--coral)">.</span></h2><p>Tous hébergés chez moi, sur mon propre serveur, derrière <span class="serif">un seul reverse proxy.</span></p></div>
 <div class="site-grid">
 <a class="site-card" href="https://portfolio.arthurp.fr"><span class="id">01 / Portfolio</span><span aria-hidden="true" class="arrow">↗</span><h3>Portfolio</h3><p>Voile de compétition et informatique, mis en page comme un magazine. Un binaire Rust.</p><span class="url">portfolio.arthurp.fr</span></a>
-<a class="site-card" href="https://links.arthurp.fr"><span class="id">02 / Liens</span><span aria-hidden="true" class="arrow">↗</span><h3>Mes liens</h3><p>Tous mes réseaux et mes moyens de contact, sur une seule page.</p><span class="url">links.arthurp.fr</span></a>
-<a class="site-card" href="https://contact.arthurp.fr"><span class="id">03 / Contact</span><span aria-hidden="true" class="arrow">↗</span><h3>Contact</h3><p>Une page simple pour m'écrire, avec l'adresse e-mail directe.</p><span class="url">contact.arthurp.fr</span></a>
-<a class="site-card" href="https://clock.arthurp.fr"><span class="id">04 / Outil</span><span aria-hidden="true" class="arrow">↗</span><h3>Clock</h3><p>Une horloge plein écran, simple et lisible de loin.</p><span class="url">clock.arthurp.fr</span></a>
-<a class="site-card" href="https://arthurp.fr"><span class="id">05 / Vous êtes ici</span><span aria-hidden="true" class="arrow">↗</span><h3>Le hub</h3><p>Cette page : le sommaire de tout le reste, servi par un binaire Rust.</p><span class="url">arthurp.fr</span></a>
+<a class="site-card" href="https://regates.arthurp.fr"><span class="id">02 / Voile</span><span aria-hidden="true" class="arrow">↗</span><h3>Régates</h3><p>Tous mes résultats de voile depuis 2018, collectés chaque semaine depuis la FFVoile.</p><span class="url">regates.arthurp.fr</span></a>
+<a class="site-card" href="https://homelab.arthurp.fr"><span class="id">03 / Homelab</span><span aria-hidden="true" class="arrow">↗</span><h3>Homelab</h3><p>Le serveur que j'ai monté chez moi : matériel, services et état en direct.</p><span class="url">homelab.arthurp.fr</span></a>
+<a class="site-card" href="https://links.arthurp.fr"><span class="id">04 / Liens</span><span aria-hidden="true" class="arrow">↗</span><h3>Mes liens</h3><p>Tous mes réseaux et mes moyens de contact, sur une seule page.</p><span class="url">links.arthurp.fr</span></a>
+<a class="site-card" href="https://contact.arthurp.fr"><span class="id">05 / Contact</span><span aria-hidden="true" class="arrow">↗</span><h3>Contact</h3><p>Une page simple pour m'écrire, avec l'adresse e-mail directe.</p><span class="url">contact.arthurp.fr</span></a>
+<a class="site-card" href="https://clock.arthurp.fr"><span class="id">06 / Outil</span><span aria-hidden="true" class="arrow">↗</span><h3>Clock</h3><p>Une horloge plein écran, simple et lisible de loin.</p><span class="url">clock.arthurp.fr</span></a>
+<a class="site-card" href="https://arthurp.fr"><span class="id">07 / Vous êtes ici</span><span aria-hidden="true" class="arrow">↗</span><h3>Le hub</h3><p>Cette page : le sommaire de tout le reste, servi par un binaire Rust.</p><span class="url">arthurp.fr</span></a>
 </div>
 <div class="page-meta"><span>Sites / auto-hébergés sur mon homelab</span><span>02 — 05</span></div>
 </section>
@@ -120,6 +123,7 @@
 <div class="lab-detail"><span class="num">02</span><div><h3>Réseau &amp; sécurité</h3><p>Pare-feu OPNsense, VPN WireGuard pour l'accès à distance, DNS Pi-hole + Unbound.</p></div></div>
 <div class="lab-detail"><span class="num">03</span><div><h3>Exposition</h3><p>Caddy en reverse proxy, certificats HTTPS automatiques, services privés réservés au VPN.</p></div></div>
 <div class="lab-detail"><span class="num">04</span><div><h3>Stockage &amp; services</h3><p>Un NAS en RAID 1 pour les photos (Immich), les films (Jellyfin) et la musique.</p></div></div>
+<a class="lab-lien" href="https://homelab.arthurp.fr">Voir le homelab en direct ↗</a>
 </div>
 <div aria-label="Aperçu du terminal" class="lab-screen"><div aria-hidden="true" class="dots"><i></i><i></i><i></i></div>
 <pre><span class="hi">$</span> pct list
@@ -146,6 +150,22 @@ server: <span class="hi">rust + caddy</span></pre>
 <div class="page-meta"><span>Arthur Puechberty / Le hub</span><span>05 — 05</span></div>
 </section>
 </main>
+<section class="mes-sites" id="mes-sites" aria-labelledby="mes-sites-titre">
+<div class="mes-sites-tete">
+<span class="kicker">A/P — mes sites</span>
+<h2 id="mes-sites-titre">Mes sites<span class="point">.</span></h2>
+<p class="mes-sites-serif">tout ce que j'ai construit, au même endroit.</p>
+</div>
+<ol class="mes-sites-liste">
+<li><span aria-current="page"><span class="n">01</span><b>Le hub</b><span>Le point de départ vers tout le reste.</span><em>vous êtes ici</em></span></li>
+<li><a href="https://portfolio.arthurp.fr"><span class="n">02</span><b>Portfolio</b><span>Qui je suis : la voile et l'informatique.</span></a></li>
+<li><a href="https://regates.arthurp.fr"><span class="n">03</span><b>Régates</b><span>Tous mes résultats de voile depuis 2018.</span></a></li>
+<li><a href="https://homelab.arthurp.fr"><span class="n">04</span><b>Homelab</b><span>Le serveur que j'ai monté chez moi, en direct.</span></a></li>
+<li><a href="https://links.arthurp.fr"><span class="n">05</span><b>Liens</b><span>Tous mes réseaux sur une page.</span></a></li>
+<li><a href="https://contact.arthurp.fr"><span class="n">06</span><b>Contact</b><span>M'écrire, pour un projet ou un partenariat.</span></a></li>
+<li><a href="https://clock.arthurp.fr"><span class="n">07</span><b>Clock</b><span>Horloge, minuteur et réveil dans le navigateur.</span></a></li>
+</ol>
+</section>
 <footer class="website-footer"><span>© 2026 Arthur Puechberty · hébergé à la maison</span><span class="footer-links"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a></span></footer>
 <script defer="" src="__APP_JS__"></script>
 </body>
