@@ -8,5 +8,14 @@
     "foot": "HUB  •  PROJETS  •  HOMELAB  •  CONTACT",
     "code1": "$ ls ~/projets",
     "code2": "rust / web / linux / ios"
+  },
+  "card_en": {
+    "kicker": "THE HUB  /  PROJECTS, SITES, CONTACT",
+    "badge": "PROJECTS  +  SITES  +  CONTACT",
+    "d1": "All my projects, my self-hosted",
+    "d2": "sites and how to reach me",
+    "foot": "HUB  •  PROJECTS  •  HOMELAB  •  CONTACT",
+    "code1": "$ ls ~/projects",
+    "code2": "rust / web / linux / ios"
   }
 }

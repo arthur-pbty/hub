@@ -12,10 +12,14 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="__MAIN_CSS__" rel="stylesheet"/>
 <link href="__CANONICAL_URL__" rel="canonical"/>
+<link href="__SITE_URL__/" hreflang="fr" rel="alternate"/>
+<link href="__SITE_URL__/en/" hreflang="en" rel="alternate"/>
+<link href="__SITE_URL__/" hreflang="x-default" rel="alternate"/>
 <meta content="Arthur Puechberty" name="author"/>
 <meta content="index,follow,max-image-preview:large" name="robots"/>
 <meta content="website" property="og:type"/>
 <meta content="fr_FR" property="og:locale"/>
+<meta content="en_GB" property="og:locale:alternate"/>
 <meta content="Arthur Puechberty — Le hub" property="og:site_name"/>
 <meta content="Arthur Puechberty | Projets, sites &amp; contact" property="og:title"/>
 <meta content="Tous mes projets (Rust, web, Linux, iOS, bots Discord), les sites hébergés sur mon homelab et comment me joindre." property="og:description"/>
@@ -31,7 +35,7 @@
 <header class="topbar">
 <a class="brand" href="#couverture">Arthur <b>Puechberty.</b></a>
 <nav aria-label="Navigation principale"><a href="#sites">Sites</a><a href="#projets">Projets</a><a href="#homelab">Homelab</a><a href="#contact">Contact</a></nav>
-<a class="vers-mes-sites" href="#mes-sites"><span class="vms-tous">Tous </span>mes sites</a>
+<div class="topbar-actions"><a class="lang-switch" href="/en/" hreflang="en" lang="en" title="Read this page in English">EN</a><a class="vers-mes-sites" href="#mes-sites"><span class="vms-tous">Tous </span>mes sites</a></div>
 </header>
 <main class="page-stack" id="contenu">
 
@@ -171,6 +175,7 @@ server: <span class="hi">rust + caddy</span></pre>
 </ol>
 </section>
 <footer class="website-footer"><span>© 2026 Arthur Puechberty · hébergé à la maison</span><span class="footer-links"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a></span></footer>
+<aside class="lang-hint" data-lang-hint="en" hidden="" lang="en"><p>This page is also available in English.</p><a href="/en/" hreflang="en">Read in English</a><button aria-label="Close" type="button">×</button></aside>
 <script defer="" src="__APP_JS__"></script>
 </body>
 </html>
