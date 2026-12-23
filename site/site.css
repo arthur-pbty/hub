@@ -185,7 +185,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 @media screen and (max-width:820px){.brand{padding-block:10px}.vers-mes-sites,.lang-switch{padding:10px}}
 @media screen and (max-width:380px){.topbar{padding:0 12px;gap:8px}.brand{font-size:15px}.topbar-actions{gap:2px}.vers-mes-sites{letter-spacing:0;padding-inline:8px}}
 @media screen{.lab-lien{padding-block:6px;margin-top:12px}}
-@media screen{.index-mark,.page-meta span:last-child{white-space:nowrap}}
+@media screen{.index-mark,.page-meta span:last-child{white-space:nowrap}.contact .page-meta{opacity:.9}}
 /* En-tête : le menu s'efface avant de pousser les boutons hors de l'écran */
 @media screen and (max-width:600px){.topbar nav{display:none}}
 /* Téléphones : le pied de chaque planche suit le contenu au lieu de passer dessus, les grands titres restent dans la feuille */
