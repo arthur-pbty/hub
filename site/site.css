@@ -13,7 +13,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .skip-link:focus{transform:none}
 
 /* Barre du haut */
-.topbar{position:sticky;top:0;z-index:80;height:63px;background:#f8f7f2ec;backdrop-filter:blur(12px);border-bottom:1px solid #242b311f;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,65px);gap:20px}
+.topbar{position:sticky;top:0;z-index:80;min-height:63px;background:#f8f7f2ec;backdrop-filter:blur(12px);border-bottom:1px solid #242b311f;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,65px);gap:20px}
 .brand{font:700 18px var(--display);text-transform:uppercase;letter-spacing:-.045em;text-decoration:none;white-space:nowrap}.brand b{color:var(--blue)}
 .topbar nav{display:flex;gap:clamp(12px,2.2vw,28px)}
 .topbar nav a{font:500 12px var(--mono);text-decoration:none;text-transform:uppercase;letter-spacing:.08em}.topbar nav a:hover{color:var(--blue)}
@@ -123,7 +123,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
   .lab-main{grid-template-columns:1fr;gap:30px}
 }
 @media(max-width:740px){
-  .topbar{height:58px;padding:0 15px}.brand{font-size:16px}.topbar nav{gap:14px}.topbar nav a{font-size:12px}.topbar nav a:nth-child(3){display:none}
+  .topbar{min-height:58px;padding:0 15px}.brand{font-size:16px}.topbar nav{gap:14px}.topbar nav a{font-size:12px}.topbar nav a:nth-child(3){display:none}
   .page-stack{padding:13px 12px 55px;gap:13px}
   .sheet{padding:26px 22px 70px}.page-meta{left:21px;right:21px;bottom:18px;font-size:12px}.kicker{font-size:12px}
   .section-top .index-mark{font-size:24px}
@@ -186,3 +186,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 @media screen and (max-width:380px){.topbar{padding:0 12px;gap:8px}.brand{font-size:15px}.topbar-actions{gap:2px}.vers-mes-sites{letter-spacing:0;padding-inline:8px}}
 @media screen{.lab-lien{padding-block:6px;margin-top:12px}}
 @media screen{.index-mark,.page-meta span:last-child{white-space:nowrap}}
+/* En-tête : le menu s'efface avant de pousser les boutons hors de l'écran */
+@media screen and (max-width:600px){.topbar nav{display:none}}
+/* Téléphones : le pied de chaque planche suit le contenu au lieu de passer dessus, les grands titres restent dans la feuille */
+@media screen and (max-width:740px){
+  .page-meta{position:static;margin-top:34px;gap:16px}
+  .sheet:not(.cover){padding-bottom:18px}
+  .cover{padding:0 0 18px}.cover-right{padding-bottom:88px}.cover .page-meta{margin:0 21px}
+  .contact h2{font-size:clamp(46px,15.2vw,110px)}
+}
+@media screen and (max-width:350px){.title-row h2{font-size:17.2vw}.site-card .id{letter-spacing:.03em}}
+@media screen and (min-width:1041px){.circle-stamp{bottom:max(9%,78px)}}
+@media screen{.section-top{gap:16px}}
+
+/* Texte agrandi (accessibilité) : l'en-tête et le message de langue passent à la ligne au lieu de sortir de l'écran */
+@media screen{
+  .topbar{flex-wrap:wrap;align-content:center;row-gap:0}
+  .topbar nav a{white-space:nowrap}
+  .topbar-actions{flex-wrap:wrap;justify-content:flex-end}
+  .lang-hint a{white-space:normal}
+}
