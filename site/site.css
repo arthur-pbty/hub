@@ -112,9 +112,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .motion-ready .sheet:not(.is-visible){opacity:.6;transform:translateY(26px)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motion-ready .sheet{opacity:1!important;transform:none!important;transition:none}.site-card{transition:none}}
 
-/* Grandes contenances */
-.sheet:not(.cover){content-visibility:auto;contain-intrinsic-size:auto 900px}
-
 @media(max-width:1040px){
   .sheet{padding:40px 35px 85px}.page-meta{left:35px;right:35px}
   .cover-left{padding-left:35px}.cover-right{padding-right:35px}
@@ -140,7 +137,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 }
 @media print{
   .topbar,.website-footer,.skip-link{display:none!important}
-  .page-stack{padding:0;display:block}.sheet{box-shadow:none;break-after:page;content-visibility:visible}
+  .page-stack{padding:0;display:block}.sheet{box-shadow:none;break-after:page}
   .motion-ready .sheet{opacity:1!important;transform:none!important}
 }
 
@@ -197,7 +194,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 }
 @media screen and (max-width:350px){.title-row h2{font-size:17.2vw}.site-card .id{letter-spacing:.03em}}
 @media screen and (min-width:1041px){.circle-stamp{bottom:max(9%,78px)}}
-@media screen{.section-top{gap:16px}}
+@media screen{
+  .section-top{gap:16px}.section-top .kicker{text-wrap:balance}.section-top .index-mark{white-space:nowrap}
+  .cover-issue>span:first-child{white-space:nowrap}
+}
+@media screen and (max-width:480px){.cover-issue{gap:14px;letter-spacing:.06em}}
 
 /* Texte agrandi (accessibilité) : l'en-tête et le message de langue passent à la ligne au lieu de sortir de l'écran */
 @media screen{
